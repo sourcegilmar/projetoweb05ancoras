@@ -1,0 +1,82 @@
+===================
+ALGUMAS OBSERVAÇÕES
+===================
+
+Resets básicos no seletor universal 
+ ATENÇÃO:
+Não confundir reset CSS com estilização global, o reset (*) serve para 
+fazer um ponto de partida previsível, o global (html), fonte, cores etc.
+deve ser definida separadamente.
+* {
+  margin: 0px;
+  border: 0px;
+  padding: 10px;
+  /*  box-sizing: border-box; 
+  preenchimento (padding) e a borda (border) dentro da largura 
+  (width) e altura (height) para facilitar a responsividade.
+  */
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+Responsividade para "img"
+  img {
+
+  max-width: 100% → impede a imagem ultrapassar o tamanho do container 
+ (não criamos container explícito)
+ height: auto → para evitar distorções, proporção original
+ max-width: 100%;
+ height: auto;
+ display: block;
+}
+.separador {
+ padding-top: 15px;
+ padding-bottom: 15px;
+ }
+
+html {
+font-size: 62.5%;
+font-size: 100%;
+/* Font-size=100% base do rem 
+}
+
+Responsividade para o título
+h1 {
+  font-size: clamp(0.6rem, 2.5vw + 1rem, 3.5rem);
+  mínimo, tamanho ideal de acordo com a largura da tela, máximo 
+  teoria parte 2 - próximo às página 26 ...
+}
+Responsividade para o menu usando display-flex
+
+
+text-align: left;
+Alinha o texto à esquerda dentro dos elementos.
+
+Os elementos no container obedecen o formato Flexbox.
+Os elementos filhos são organizados horizontalmente, por padrão.
+
+gap: 0.1rem;
+Espaçamento entre os elementos filhos do Flexbox.
+Corresponde a 10% do tamanho da fonte raiz.
+
+overflow-x: auto;
+Controla o conteúdo que ultrapassa a largura disponível na horizontal.
+visible: transborda.
+hidden: esconde o conteúdo excedente.
+scroll: disponibiliza rolagem horizontal.
+auto: disponibiliza rolagem quando necessário.
+
+Responsividade para o menu usando display-flex
+.menu {
+ text-align: left;
+ display: flex;
+ gap: 0.1rem;
+ overflow-x: auto;
+ white-space: nowrap;
+}
+
+Responsividade para o menu complementando com clamp
+.menu a {
+font-size: clamp(0.6rem, 2.0vw, 2rem);
+0.0rem para dispositivos (apps) e 2rem para desktop
+}
